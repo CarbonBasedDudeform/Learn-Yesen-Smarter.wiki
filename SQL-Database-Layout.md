@@ -14,7 +14,10 @@ Currently there are two tables used in the database.
 
 The questions table, called just "Questions" in the database, is used to store data related to questions and it looks like this:
 
-> <p style="font-size: 0.2em">|  QuestionID (INT, non-nullable) |  Question (VARCHAR[140]) | Category (VARCHAR[50]) |</p>
+
+| QuestionID (INT, non-nullable)       | Question (VARCHAR[140])           | Category (VARCHAR[50])|
+| ------------------------------------ |:---------------------------------:| ---------------------:|
+| 0                                    | What's the inheritance relathi... | CodeComplete          |
 
 * The QuestionID is used to identify the questions
 * The Question Column contains the question to be displayed to the user
@@ -24,9 +27,9 @@ The questions table, called just "Questions" in the database, is used to store d
 
 The review table, called just "Review" in the database, is used to store data related to when the questions should be reviewed for varying users.
 
-|-------------------------------------|------------------------------------------|--------------------------------------------------|<br>
-| UserID (INT, non-nullable) | QuestionID (INT, non-nullable) | LastTook (DateTime) | Priority (INT) |<br>
-|-------------------------------------|------------------------------------------|--------------------------------------------------|
+| UserID (INT, non-nullable) | QuestionID (INT, non-nullable) | LastTook (DateTime) | Priority (INT) |
+| -------------------------- |:------------------------------:|:-------------------:| --------------:|
+| 0                          | 0                              | 10/04/14            | 100            |
 
 * The UserID identifies the User
 * The QuestionID identifies the Question
@@ -39,9 +42,9 @@ The user information table, "Users" in the database, stores data about the users
 
 Currently just supports locally registered users but will probably need to be modified in the future to allow for OAuth.
 
-|-------------------------------------|--------------------------------------|--------------------------------------|---------------------------- |<br>
-| UserID (INT, non-nullable) | UserName (VARCHAR[20]) | Password (VARCHAR[50]) | Salt (VARCHAR[50]) | <br>
-|-------------------------------------|--------------------------------------|--------------------------------------|---------------------------- |
+| UserID (INT, non-nullable) | UserName (VARCHAR[20]) | Password (VARCHAR[50]) | Salt (VARCHAR[50]) |
+| -------------------------- |:----------------------:|:----------------------:| -------------------|
+| 0                          | HybridMoments          | a91k12381!?9c-;@#q...  | asdebt3            |
 
 * UserID is the Id of the User
 * UserName is that users name that they create when registering.
