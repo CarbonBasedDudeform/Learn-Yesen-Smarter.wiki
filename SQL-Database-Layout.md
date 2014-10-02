@@ -14,9 +14,9 @@ Currently there are two tables used in the database.
 
 The questions table, called just "Questions" in the database, is used to store data related to questions and it looks like this:
 
-|-------------------------------------------------------------------------------------|
-|  QuestionID (INT, non-nullable) |  Question (VARCHAR[140]) | Category (VARCHAR[50]) |
-|-------------------------------------------------------------------------------------|
+`|-------------------------------------------------------------------------------------|`
+`|  QuestionID (INT, non-nullable) |  Question (VARCHAR[140]) | Category (VARCHAR[50]) |`
+`|-------------------------------------------------------------------------------------|`
 
 * The QuestionID is used to identify the questions
 * The Question Column contains the question to be displayed to the user
