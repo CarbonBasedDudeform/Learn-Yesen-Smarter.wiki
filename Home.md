@@ -9,7 +9,7 @@ Welcome to the Learn-Yesen-Smarter wiki!
 1. [SQL Database Layout](# 2. SQL Database Layout)
 
 ***
-Summary
+## Summary
 
 Learn Yesen Smart is a tool aimed at automating the job of reviewing learned content using spaced repetition. 
 
