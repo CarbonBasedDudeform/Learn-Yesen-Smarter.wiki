@@ -42,7 +42,9 @@ The user information table, "Users" in the database, stores data about the users
 
 Currently just supports locally registered users but will probably need to be modified in the future to allow for OAuth.
 
-| UserID (INT, non-nullable) | UserName (VARCHAR[20]) | Password (VARCHAR[50]) | Salt (VARCHAR[50]) |
+**ALL NON-NULLABLE**
+
+| UserID (INT) | UserName (VARCHAR[20]) | Password (VARCHAR[50]) | Salt (VARCHAR[50]) |
 | -------------------------- |:----------------------:|:----------------------:| -------------------|
 | 0                          | HybridMoments          | a91k12381!?9c-;@#q...  | asdebt3            |
 
