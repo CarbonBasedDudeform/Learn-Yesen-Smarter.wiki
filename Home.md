@@ -6,8 +6,8 @@ Welcome to the Learn-Yesen-Smarter wiki!
 
 ## Contents
 
-1. [Summary](## 1. Summary)
-2. [SQL Database Layout](## 2. SQL Database Layout)
+1. [Summary](# 1. Summary)
+2. [SQL Database Layout](# 2. SQL Database Layout)
 
 ***
 ## 1. Summary
