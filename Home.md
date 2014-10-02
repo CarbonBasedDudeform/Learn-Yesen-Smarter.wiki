@@ -1,9 +1,6 @@
 # Learn Yesen Smarter
 
 ***
-
-Welcome to the Learn-Yesen-Smarter wiki!
-
 ## Contents
 
 1. [SQL Database Layout](# 2. SQL Database Layout)
