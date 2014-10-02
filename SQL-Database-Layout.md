@@ -44,7 +44,7 @@ Currently just supports locally registered users but will probably need to be mo
 
 **ALL NON-NULLABLE**
 
-| UserID (INT) | UserName (VARCHAR[20]) | Password (VARCHAR[50]) | Salt (VARCHAR[50]) |
+| UserID (INT) | UserName (VARCHAR[20]) | Password (VARBINARY[50]) | Salt (VARCHAR[50]) |
 | -------------------------- |:----------------------:|:----------------------:| -------------------|
 | 0                          | HybridMoments          | a91k12381!?9c-;@#q...  | asdebt3            |
 
