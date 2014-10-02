@@ -2,7 +2,8 @@
 
 ## Contents
 
-1. [SQL Database Layout](# 2. SQL Database Layout)
+1. [SQL Database Layout](SQL Database Layout)
+
 
 ***
 ## Summary
