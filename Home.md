@@ -1,6 +1,5 @@
 # Learn Yesen Smarter
 
-***
 ## Contents
 
 1. [SQL Database Layout](# 2. SQL Database Layout)
