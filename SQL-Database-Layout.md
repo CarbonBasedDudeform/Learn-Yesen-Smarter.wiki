@@ -15,7 +15,7 @@ Currently there are two tables used in the database.
 The questions table, called just "Questions" in the database, is used to store data related to questions and it looks like this:
 
 
-| QuestionID (INT, non-nullable)       | Question (VARCHAR[140])           | CategoryID (INT, non-nullable)|
+| QuestionID (INT, non-nullable)       | Question (NVARCHAR[140])           | CategoryID (INT, non-nullable)|
 | ------------------------------------ |:---------------------------------:| -----------------------------:|
 | 0                                    | What's the inheritance relathi... | 0                             |
 
@@ -27,7 +27,7 @@ The questions table, called just "Questions" in the database, is used to store d
 
 The category table, called just "Category" in the database, is used to store data related to the category of the questions and it looks like this:
 
-| CategoryID (INT, non-nullable)       | Category (VARCHAR[50])|
+| CategoryID (INT, non-nullable)       | Category (NVARCHAR[50])|
 | ------------------------------------ | ---------------------:|
 | 0                                    | CodeComplete          |
 
@@ -56,7 +56,7 @@ Currently just supports locally registered users but will probably need to be mo
 
 **ALL NON-NULLABLE**
 
-| UserID (INT) | UserName (VARCHAR[20]) | Password (BINARY[128]) | Salt (VARCHAR[50]) |
+| UserID (INT) | UserName (NVARCHAR[20]) | Password (BINARY[128]) | Salt (VARCHAR[50]) |
 | -------------------------- |:----------------------:|:----------------------:| -------------------|
 | 0                          | HybridMoments          | a91k12381!?9c-;@#q...  | asdebt3            |
 
