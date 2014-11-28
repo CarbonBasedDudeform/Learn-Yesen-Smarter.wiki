@@ -3,6 +3,7 @@
 ## Contents
 
 1. [SQL Database Layout](SQL Database Layout)
+2. [Code Architecture](Code Architecture)
 
 
 ***
