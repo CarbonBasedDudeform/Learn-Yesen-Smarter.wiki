@@ -1,7 +1,7 @@
 This page contains a breakdown on the code architecture.
 You can learn more about the individual parts here.
 
-## General Overview
+# General Overview
 
 The software uses MVC, its largely broken into two sections: Authoring and Performing.
 The Authoring section handles authoring questions and creating tasks.
