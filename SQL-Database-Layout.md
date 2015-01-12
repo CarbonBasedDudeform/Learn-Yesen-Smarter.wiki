@@ -38,7 +38,7 @@ The category table, called just "Category" in the database, is used to store dat
 
 The review table, called just "Review" in the database, is used to store data related to when the questions should be reviewed for varying users.
 
-| UserID (INT, non-nullable) | QuestionID (INT, non-nullable) | CategoryID(INT, non-nullable) | LastTook (DateTime) | Priority (INT) |
+| UserID (INT, non-nullable) | QuestionID (INT, non-nullable) | CategoryID(INT) | LastTook (DateTime) | Priority (INT) |
 | -------------------------- |:------------------------------:|:-----------------------------:|:-------------------:| --------------:|
 | 0                          | 0                              | 10/04/14            | 100            |
 
